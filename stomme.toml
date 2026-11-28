@@ -30,6 +30,8 @@ public = [
   "crates/greppa-ui/src/scenes/directions/desktop/parts.rs",
   "crates/greppa-ui/src/scenes/directions/desktop/polish.rs",
   "crates/greppa-ui/src/scenes/directions/desktop/precise.rs",
+  "crates/greppa-ui/src/scenes/directions/desktop/precise/header.rs",
+  "crates/greppa-ui/src/scenes/directions/desktop/precise/notes.rs",
   "crates/greppa-ui/src/scenes/directions/desktop/precise/ranges.rs",
   "crates/greppa-ui/src/scenes/directions/desktop/profile.rs",
   "crates/greppa-ui/src/scenes/directions/syntax.rs",

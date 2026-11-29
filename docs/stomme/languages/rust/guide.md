@@ -30,8 +30,10 @@ panics, and parsing.
   `.expect("a validated identifier parses")`.
 - Never discard a `Result`. `let _ =`, `_ =`, `drop(result)`, and an unused `.ok()` all discard it.
   Propagate it, or handle the error in a `match` or `if let Err(error)`.
-- In `Drop`, where no caller can take a cleanup error, print it with `eprintln!` inside
-  `if let Err(error)`. Put `#[expect(clippy::print_stderr, reason = "...")]` on the `drop` method.
+- In `Drop`, where no caller can take a cleanup error, write it to `io::stderr()` inside
+  `if let Err(error)`. Match the write result and ignore a failed write, because stderr is the last
+  place the error can go. `eprintln!` needs a `print_stderr` suppression, and `stomme check`
+  rejects an added suppression.
 
 ## Statements and expressions
 

@@ -1,12 +1,12 @@
 schema = 1
-version = "0.2.10"
+version = "0.2.11"
 agents = "59dbc0061ee07d5fc1e6353bb2349f34ec4fba7ba8fafaa0ea6afd6a344a18a2"
 
 [files]
-"languages/rust/guide.md" = "1461932c26db7081a0cfe660bdcb5f2796638d6e748fea3748befad42cdd80cb"
+"languages/rust/guide.md" = "408ed40550da8c815e18dff77b74675f37fa36e7e549520980020e3b1c2f268a"
 "layers/gpui-component/guide.md" = "80e4225fceffebd0825c3ca2827cfb9c17da41a09676b35d0c2d2d49594492a3"
 "layers/gpui/guide.md" = "b5022efcf206aa2c7015da9ebc941419456dd40777a6d5b006d35a8aeeb4a861"
-"ocr-rules.json" = "e55b612d670e25c4f941c778605c49883151618270b135ccf48c293f895a3a22"
+"ocr-rules.json" = "1d2f47ab4f065ef465cdd45e2983046acde51b6000dfc21dc6e7773043e017ed"
 "shared/adr/0001-documentation-scope.md" = "4b32e3d006224eb541fb43852692cd7bf05a279c33b366cec856e246ba191297"
 "shared/adr/0002-capability-modules.md" = "70beb0336937fbcd9ded53b535068c0de8bef4f6b0959a133278017bf114831c"
 "shared/adr/0003-owner-folders-and-file-names.md" = "0d26b102337e44c74af89e4f935d8db6db5d7594d8f0a1b860d7d7393fe0d727"
